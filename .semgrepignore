@@ -1,0 +1,22 @@
+# Semgrep's built-in ignore list, minus test paths (test/, tests/, *_test.go),
+# so the tests in tests/ are scanned too. A .semgrepignore here replaces the
+# built-in list, so the rest of it is repeated below.
+:include .gitignore
+
+# Common large paths
+node_modules/
+build/
+dist/
+vendor/
+.env/
+.venv/
+.tox/
+*.min.js
+.npm/
+.yarn/
+
+# Semgrep rules folder
+.semgrep
+
+# Semgrep-action log folder
+.semgrep_logs/
